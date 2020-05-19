@@ -1,4 +1,4 @@
-* 現在整個組織都處於正在架構階段，所有有些規定與定義可能會有所更動，請時時關注!
+* P.S. 現在整個組織都處於正在架構階段，所有有些規定與定義可能會有所更動，請時時關注!
 
 SHELTER ZONE 現在正處於由 伺服器Server 轉向 組織Organization 的一個過程中。<br>
 而SZ的願景則是成為一個網路社群，詳見 [SZ回憶錄 - SZ核心理念](https://shelter-zone.github.io/SZ-Memoir-Server-Management/Memoir/core_value.html)
