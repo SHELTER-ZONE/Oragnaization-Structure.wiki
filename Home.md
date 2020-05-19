@@ -1,1 +1,17 @@
-Welcome to the Oragnaization-Structure wiki!
+SHELTER ZONE 現在正處於由 伺服器Server 轉向 組織Organization 的一個過程中。<br>
+而SZ的願景則是成為一個網路社群，詳見 [SZ回憶錄 - SZ核心理念](https://shelter-zone.github.io/SZ-Memoir-Server-Management/Memoir/core_value.html)
+
+根據輔仁大學圖書資訊學系副教授，毛慶禎，`Introduction of Internet Community` 中指出網路社群的定義：
+1. 表達的自由
+2. 沒有集權的控制
+3. 多對多的傳播
+4. 成員出自於自願的行為
+
+## WHY：為什麼要轉變為組織?
+### 原因1：
+根據前述，社群的定義，SZ要成為網路社群我們必須要排除極權的控制，而一個伺服器不可能在一瞬間就將領導者的職位抹除，
+這會使伺服器失去方向與核心領導經營能力，必須一步步的慢慢實現；因此，邁向組織化是訓練與轉變最好的選擇。
+
+### 原因2：
+與原因1正好相乘，我研究所已經要畢業了，之後要去當兵、找工作。出了社會後我也許不再會有像現在這麼多充足的時間能管理經營SZ，
+我需要有人幫我分擔，一同經營SZ。換句話說，我必須讓SZ在沒有我的情況下，也能正常的好好運作下去。
